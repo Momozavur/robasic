@@ -1,0 +1,15 @@
+Notes
+Release Name: 1.18.1
+
+Notes:
+1.18.1 - 14 Feb 2010 (beta)
+---------------------------
+Changes:
+. Added "-speech" cmd-line switch
+  - Captures text from COUT and outputs to Speech API
+  - Ctrl+RESET and FullSpeed mode (ie. disk access) will purge the speech buffers
+
+Fixed:
+. [Bug #16699] Debugger: G xxxx not clearing BP
+. [Bug #16688] Debugger RUN <script-file> still not 100%
+  - Honour absolute path (ie. don't prefix with CWD)
